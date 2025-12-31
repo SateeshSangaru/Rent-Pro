@@ -1,3 +1,9 @@
+import { Typography } from "@mui/material";
+
 export default function Login() {
-  return <h3>Login Page</h3>
+  return (
+    <Typography variant="h4" align="center" sx={{ mt: 4 }}>
+      Login Page
+    </Typography>
+  );
 }
